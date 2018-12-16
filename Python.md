@@ -8,6 +8,12 @@ Result: 1,2,3,4,5,6,7,8
 ```
 
 * File & CSV
+  * Read Text file
+```python
+    file = open(filename,'r')
+    query=file.read()
+    file.close()
+```
 
 * JSON
 
